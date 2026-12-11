@@ -24,11 +24,7 @@
 
 ---
 
-### 🐍 Contribution Snake
 
-![Snake animation](https://raw.githubusercontent.com/younesbslh121/younesbslh121/output/github-contribution-grid-snake-dark.svg)
-
----
 
 ### 🌐 Let's Connect
 

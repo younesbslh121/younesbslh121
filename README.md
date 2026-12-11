@@ -1,45 +1,37 @@
-
 <div align="center">
 
 # ⚡ Younes Boussalah
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+%40+INPT;Python+%7C+Backend+%7C+Cloud+%26+DevOps;Building+Ideas+Into+Reality+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Software+Engineering+%F0%9F%92%BB;Distributed+Systems+%7C+Cloud+%7C+IoT;Automate.+Build.+Deploy.+Scale.+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=younesbslh121&style=for-the-badge&color=00D9FF" />
 
-<br/>
+### ☁️ Automate. Build. Deploy. Scale.
 
-### 🧠 Code. Build. Deploy. Repeat.
+🎓 **Engineering Student @ INPT, Morocco 🇲🇦**
 
-🎓 Engineering Student @ **INPT, Morocco** 🇲🇦  
-💻 Passionate about **Software Engineering, Cloud & AI**  
-🚀 Turning complex problems into elegant solutions
+🌐 **Ubiquitous & Distributed Systems — Cloud & IoT**
 
----
-
-### 🛠️ My Tech Universe
-
-<img src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,spring,docker,kubernetes,aws,terraform,jenkins,git,github,postgres,mongodb&perline=8" />
+🚀 Passionate about **Cloud Computing, DevOps & Software Engineering**
 
 ---
 
-### 📊 My GitHub Pulse
+### 🛠️ Tech Stack
 
-<img src="https://github-readme-stats.vercel.app/api?username=younesbslh121&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,githubactions,linux,python&perline=8" />
 
-<img src="https://streak-stats.demolab.com?user=younesbslh121&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=java,js,fastapi,flask,spring,git,postgres,mongodb&perline=8" />
 
 ---
 
-### 🐍 Watch My Contributions Come Alive
+### 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/younesbslh121/younesbslh121/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
-### 🌐 Let's Build Something Amazing
+### 🌐 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/younesbslh121)
 
 </div>
-

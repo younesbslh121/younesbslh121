@@ -1,33 +1,16 @@
+
 <div align="center">
 
-# ⚡ Younes Boussalah
+### ⚡ SYSTEM STATUS: BUILDING THE FUTURE
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Software+Engineering+%F0%9F%92%BB;Distributed+Systems+%7C+Cloud+%7C+IoT;Automate.+Build.+Deploy.+Scale.+%F0%9F%9A%80)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2300&pause=700&color=00FFB3&center=true&vCenter=true&width=650&height=110&lines=%24+initializing+cloud+environment...;%24+building+distributed+systems...;%24+deploying+with+Docker+%26+Kubernetes...;%24+automating+everything...;%E2%9C%94+deployment+successful!" alt="Animated terminal" />
 
-<img src="https://komarev.com/ghpvc/?username=younesbslh121&style=for-the-badge&color=00D9FF" />
+<br/>
 
-### ☁️ Automate. Build. Deploy. Scale.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:123D42,100:0D1117&height=3&section=footer" width="80%"/>
 
-🎓 **Engineering Student @ INPT, Morocco 🇲🇦**
+**☁️ CLOUD & DEVOPS  ·  💻 SOFTWARE ENGINEERING**
 
-🌐 **Ubiquitous & Distributed Systems — Cloud & IoT**
-
-🚀 Passionate about **Cloud Computing, DevOps & Software Engineering**
-
----
-
-### 🛠️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,githubactions,linux,python&perline=8" />
-
-<img src="https://skillicons.dev/icons?i=java,js,fastapi,flask,spring,git,postgres,mongodb&perline=8" />
-
----
-
-
-
-### 🌐 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/younesbslh121)
+<sub>Think. Automate. Deploy. Innovate.</sub>
 
 </div>

@@ -1,32 +1,45 @@
-# Hey, I'm Younes Boussalah 👋
+```html
+<div align="center">
 
-### Software Engineering • Cloud & DevOps • AI
+# ⚡ Younes Boussalah
 
-🎓 Engineering Student at **INPT, Morocco** 🇲🇦
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+%40+INPT;Python+%7C+Backend+%7C+Cloud+%26+DevOps;Building+Ideas+Into+Reality+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-💡 Passionate about building scalable applications, automating infrastructure, and bringing AI solutions to life.
+<img src="https://komarev.com/ghpvc/?username=younesbslh121&style=for-the-badge&color=00D9FF" />
 
-🚀 *From code to cloud — I love building things that actually work.*
+<br/>
 
-### ⚡ Tech Stack
+### 🧠 Code. Build. Deploy. Repeat.
 
-**Languages:** Python · Java · JavaScript · SQL
+🎓 Engineering Student @ **INPT, Morocco** 🇲🇦  
+💻 Passionate about **Software Engineering, Cloud & AI**  
+🚀 Turning complex problems into elegant solutions
 
-**Backend:** FastAPI · Flask · Spring Boot · Node.js
+---
 
-**Cloud & DevOps:** AWS · Docker · Kubernetes · Terraform · Jenkins · GitHub Actions
+### 🛠️ My Tech Universe
 
-**AI & Data:** Machine Learning · Deep Learning · MLOps
+<img src="https://skillicons.dev/icons?i=python,java,js,fastapi,flask,spring,docker,kubernetes,aws,terraform,jenkins,git,github,postgres,mongodb&perline=8" />
 
-**Databases:** PostgreSQL · MySQL · MongoDB
+---
 
-### 📊 GitHub Activity
+### 📊 My GitHub Pulse
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=younesbslh121&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=younesbslh121&show_icons=true&theme=tokyonight&hide_border=true" />
 
-### 🤝 Let's Connect
+<img src="https://streak-stats.demolab.com?user=younesbslh121&theme=tokyonight&hide_border=true" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/younesboussalah)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/younesbslh121)
+---
 
-*"Always learning. Always building. Always improving."* 🚀
+### 🐍 Watch My Contributions Come Alive
+
+![Snake animation](https://raw.githubusercontent.com/younesbslh121/younesbslh121/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+### 🌐 Let's Build Something Amazing
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/younesbslh121)
+
+</div>
+```

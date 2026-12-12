@@ -1,4 +1,4 @@
-![Younes Boussalah — Cloud & DevOps Engineering](assets/banner.svg)
+![Younes Boussalah — Cloud & DevOps Engineering](banner.svg)
 
 I'm a **software engineering student at INPT (Morocco)**, specializing in **Ubiquitous & Distributed Systems — Cloud & IoT**. I build cloud-native platforms and backend applications, with a focus on infrastructure automation, container orchestration, CI/CD, and reliable deployments.
 

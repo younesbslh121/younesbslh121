@@ -1,71 +1,61 @@
 
 <div align="center">
 
-<!-- DARK NEON HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:080820,100:16213E&height=180&section=header&text=YOUNES%20BOUSSALAH&fontSize=42&fontColor=00E5FF&animation=twinkling&fontAlignY=35&desc=Cloud%20%26%20DevOps%20%7C%20Software%20Engineering&descSize=17&descAlignY=58"/>
+# Younes Boussalah
 
-<!-- ANIMATED TYPING -->
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2000&pause=650&color=00E5FF&center=true&vCenter=true&width=700&height=70&lines=%E2%98%81%EF%B8%8F+Cloud+%26+DevOps+Engineering;%F0%9F%90%B3+Docker+%7C+Kubernetes+%7C+Terraform;%E2%9A%99%EF%B8%8F+CI%2FCD+%7C+Infrastructure+Automation;%F0%9F%92%BB+Backend+%26+Distributed+Systems;%F0%9F%9A%80+Build.+Automate.+Deploy.+Scale." alt="Animated typing"/>
-</a>
+**Cloud & DevOps | Software Engineering | Distributed Systems & IoT**
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+cloud-native+infrastructure.;Automating+deployments+and+platforms.;Engineering+scalable+distributed+systems." alt="Typing animation" />
 
-<img src="https://komarev.com/ghpvc/?username=younesbslh121&label=PROFILE+VIEWS&color=0D1117&style=for-the-badge"/>
+</div>
 
-<br/><br/>
+I'm a **Software Engineering student at INPT**, specializing in **Ubiquitous & Distributed Systems — Cloud & IoT**.
 
-🎓 **Engineering Student @ INPT, Morocco 🇲🇦**
+My interests lie at the intersection of **Cloud Infrastructure, DevOps, Platform Engineering, and Backend Development**. I work on infrastructure automation, container orchestration, CI/CD pipelines, and cloud-native applications.
 
-🌐 **Ubiquitous & Distributed Systems — Cloud & IoT**
+I enjoy understanding how systems work under the hood — from application architecture to infrastructure provisioning, deployment automation, and observability.
 
-⚡ *Turning ideas into scalable, automated solutions.*
+Based in **Morocco**.
+
+## Selected work
+
+| **Project** | **What it is** | **Stack** |
+|---|---|---|
+| [**cloud-native-idp-platform**](https://github.com/younesbslh121/cloud-native-idp-platform) | Internal Developer Platform using the BACK stack. Self-service AWS resource provisioning, GitOps delivery, and Kubernetes policy enforcement. | Kubernetes, Backstage, ArgoCD, Crossplane, Kyverno, AWS |
+| [**openstack-private-cloud**](https://github.com/younesbslh121/openstack-private-cloud) | Private cloud infrastructure built with OpenStack and Kolla-Ansible. Automated provisioning, orchestration, and infrastructure monitoring. | OpenStack, Ansible, Terraform, Prometheus, Grafana |
+| [**AWS-FinOps-Automation**](https://github.com/younesbslh121/AWS-FinOps-Automation) | Serverless AWS cost optimization through automated EC2 scheduling, event-driven execution, and infrastructure as code. | AWS Lambda, EventBridge, Python, Terraform |
+| [**data-archival-platform**](https://github.com/younesbslh121/data-archival-platform) | Cloud-based data archival system with automated storage lifecycle management and CI/CD workflows. | AWS, Spring Boot, Python, PostgreSQL, Terraform |
+| [**ONEE-STAGE**](https://github.com/younesbslh121/ONEE-STAGE) | Fleet management platform with vehicle geolocation, mission tracking, interactive maps, and automated frontend deployment. | React, Flask, Python, GitHub Actions |
+
+## Stack
+
+**Languages** Python, Java, C++, JavaScript, TypeScript, SQL
+
+**Backend** FastAPI, Flask, Spring Boot, REST APIs, Microservices
+
+**Cloud & Infrastructure** AWS, Azure, OpenStack, Docker, Kubernetes, Terraform, Ansible
+
+**DevOps & Platform Engineering** GitHub Actions, Jenkins, ArgoCD, Backstage, Crossplane, Helm, CI/CD, GitOps
+
+**Observability** Prometheus, Grafana, CloudWatch
+
+**Data & Messaging** PostgreSQL, MySQL, MongoDB, Redis, DynamoDB, Amazon SQS
+
+**Systems & IoT** Linux, Bash, Distributed Systems, Raspberry Pi, Arduino
+
+## Currently exploring
+
+- Cloud-native architecture and platform engineering
+- Kubernetes orchestration and GitOps workflows
+- Infrastructure automation and cloud reliability
+- Distributed backend systems and event-driven applications
 
 ---
 
-## ☁️ CLOUD & DEVOPS
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,ansible,jenkins,githubactions,linux,bash&perline=5&theme=dark" />
+**Build. Automate. Deploy. Scale.**
 
-<br/>
-
-## 💻 SOFTWARE ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,fastapi,flask,spring,nodejs,react&perline=5&theme=dark" />
-
-<br/>
-
-## 🗄️ DATABASES & TOOLS
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,git,github,gitlab,postman,vscode,idea&perline=5&theme=dark" />
-
-<br/>
-
-## 🤖 AI, DATA & IoT
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,raspberrypi,arduino&perline=6&theme=dark" />
-
----
-
-## ⚡ SYSTEM TERMINAL
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=1500&pause=450&color=00FF9C&center=true&vCenter=true&width=700&height=90&lines=%24+initializing+cloud+environment...;%24+building+microservices...;%24+configuring+CI%2FCD+pipelines...;%24+deploying+containers...;%24+scaling+infrastructure...;%E2%9C%94+SYSTEM+READY!" alt="Terminal animation"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:00E5FF,100:000000&height=2" width="85%"/>
-
-### 🌐 LET'S CONNECT
-
-<a href="https://github.com/younesbslh121">
-<img src="https://img.shields.io/badge/GitHub-080808?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Think+Cloud.+Build+Smart.+Automate+Everything.;Always+Learning.+Always+Building." alt="Animated footer"/>
-
-<!-- DARK FOOTER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213E,50:080820,100:000000&height=110&section=footer"/>
+[GitHub](https://github.com/younesbslh121)
 
 </div>
